@@ -1,25 +1,52 @@
-# Visualizador de música
+# Music Visualizer
 
-Mod para Minecraft Java 1.21.11 (Fabric). Añade el bloque **Proyector de música**,
-que dibuja una esfera de puntos que se mueve con lo que suena en tu PC (por ejemplo, Spotify).
+A Fabric mod for Minecraft Java 1.21.11 that adds the **Music Projector**: a block that
+displays a glowing sphere of dots that moves to whatever is playing on your PC, such as Spotify.
 
-## Requisitos
-- Minecraft 1.21.11, Fabric Loader 0.18.1 o superior y Fabric API
+## Crafting
+
+![Music Projector crafting recipe](docs/crafting.png)
+
+| | Left | Middle | Right |
+|---|---|---|---|
+| **Top** | Glass | Glass | Glass |
+| **Center** | Glass | Note Block | Glass |
+| **Bottom** | Obsidian | Redstone Dust | Obsidian |
+
+The block is also available in the Redstone tab of the creative inventory.
+
+## Usage
+
+Place the block, play some music and right-click the block to open its menu:
+
+- **Shape:** size, height, rotation speed and dot quality
+- **Look:** brightness and reaction strength
+- **Color:** color picker, RGB sliders, hex code, presets, solid, gradient and rainbow modes
+
+Each projector keeps its own settings. Visible projectors share a dot budget to help performance.
+
+## Requirements
+
+- Minecraft 1.21.11
+- Fabric Loader 0.18.1 or newer
+- Fabric API
 - Java 21
 
-## Uso
-- El bloque está en el inventario creativo, pestaña de Redstone. También se puede fabricar.
-- Clic derecho: menú de tamaño, altura, brillo, reacción, giro, puntos y una pantalla de color (selector, RGB, código hex, degradado y arcoíris).
-- Los proyectores visibles comparten un límite de puntos para cuidar el rendimiento.
+## Installation
+
+Put the mod `.jar` and Fabric API in your `mods` folder.
 
 ## Audio
-- Windows: se capta la salida de audio predeterminada.
-- Linux/macOS: elige como entrada predeterminada el "monitor" o BlackHole.
-- Reacciona a todo lo que suena, también al juego. El audio no se graba ni se envía.
 
-## Compilar
+- **Windows:** the default audio output is captured automatically.
+- **Linux / macOS:** set a monitor device or BlackHole as the default input.
+- The mod reacts to all audio on that device, including game sounds.
+- Audio is analyzed locally. It is not recorded or sent anywhere.
+
+## Building
+
 ```
-./gradlew build        # en Windows: gradlew.bat build
+./gradlew build        # Windows: .\gradlew.bat build
 ```
-El `.jar` queda en `build/libs/` (usa el que no termina en `-sources`).
-Con GitHub Actions, descárgalo del artefacto `mod` de una ejecución correcta.
+
+The `.jar` is created in `build/libs/` (use the one without `-sources`).

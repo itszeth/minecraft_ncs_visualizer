@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube_bottom_top","textures":{"top":"visualizador:block/proyector_arriba","side":"visualizador:block/proyector_lado","bottom":"visualizador:block/proyector_abajo"}}

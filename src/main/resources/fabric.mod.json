@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "visualizador",
+  "version": "2.1.0",
+  "name": "Visualizador de música",
+  "description": "Bloque que proyecta una esfera de puntos que reacciona a tu música.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.visualizador.VisualizadorMod"],
+    "client": ["com.visualizador.client.VisualizadorClient"]
+  },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
